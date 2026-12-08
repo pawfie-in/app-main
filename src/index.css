@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+/* ─── Pawfie.in Design Tokens ────────────────────────────────────────────── */
+@theme {
+  /* Core Pawfie.in Palette */
+  --color-pawfie-primary:  #FD88B2;   /* Primary Pink */
+  --color-pawfie-deep:     #FC73A2;   /* Deep Gradient Pink */
+  --color-pawfie-soft:     #FCAECB;   /* Soft Pink */
+  --color-pawfie-maroon:   #77001E;   /* Maroon — Tagline & High-Contrast Accent */
+  --color-pawfie-maroon-hover: #5A0016;
+  --color-pawfie-white:    #FFFFFF;   /* White — Pawfie.in & P-frame */
+
+  /* Harmonious UI Surfaces & Text */
+  --color-pawfie-blush:    #FFF7FA;   /* Page background */
+  --color-pawfie-tint:     #FFF0F5;   /* Card tint */
+  --color-pawfie-border:   #FAD4E2;   /* Subtle pink border */
+  --color-pawfie-ink:      #2B1018;   /* Primary body ink */
+  --color-pawfie-muted:    #6A4853;   /* Secondary body ink */
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+/* ─── Base ───────────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-pawfie-blush);
+  color: var(--color-pawfie-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+/* ─── Brand Gradient Helpers ─────────────────────────────────────────────── */
+.bg-pawfie-gradient {
+  background: linear-gradient(135deg, #FC73A2 0%, #FD88B2 52%, #FCAECB 100%);
+}
+
+.bg-pawfie-soft-gradient {
+  background: linear-gradient(180deg, #FFF7FA 0%, #FFEBF2 100%);
+}
+
+/* ─── Keyframes ──────────────────────────────────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%      { transform: translateY(-10px) rotate(3deg); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  14%      { transform: scale(1.16); }
+  28%      { transform: scale(1); }
+  42%      { transform: scale(1.12); }
+  70%      { transform: scale(1); }
+}
+@keyframes bounceIn {
+  0%   { opacity: 0; transform: scale(0.9); }
+  60%  { opacity: 1; transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%      { transform: translate(10px, -6px) scale(1.03); }
+  66%      { transform: translate(-6px, 8px) scale(0.98); }
+}
+@keyframes counterFlash {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.72; transform: scale(1.04); }
+}
+@keyframes pawfieBurst {
+  0%   { opacity: 0; transform: scale(0.35); filter: blur(6px); }
+  55%  { opacity: 1; transform: scale(1.12); filter: blur(0px); }
+  78%  { opacity: 1; transform: scale(0.97); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes burstRing {
+  0%   { opacity: 0.85; transform: scale(0.35); }
+  100% { opacity: 0; transform: scale(2.4); }
+}
+@keyframes burstParticle {
+  0%   { opacity: 1; transform: translate(0, 0) scale(0.5); }
+  100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(1.25); }
+}
+@keyframes checkPop {
+  0%   { opacity: 0; transform: scale(0.65); }
+  65%  { opacity: 1; transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes checkCircleDraw {
+  0%   { stroke-dashoffset: 166; }
+  100% { stroke-dashoffset: 0; }
+}
+@keyframes checkTickDraw {
+  0%   { stroke-dashoffset: 40; }
+  100% { stroke-dashoffset: 0; }
+}
+@keyframes checkPulse {
+  0%   { opacity: 0.7; transform: scale(0.95); }
+  100% { opacity: 0; transform: scale(1.38); }
+}
+
+/* ─── Animation Utilities ────────────────────────────────────────────────── */
+.animate-float        { animation: float 4.5s ease-in-out infinite; }
+.animate-float-slow   { animation: float 6.5s ease-in-out infinite; }
+.animate-float-delay  { animation: float 4.5s ease-in-out 1.2s infinite; }
+.animate-fadeInUp     { animation: fadeInUp 0.55s ease-out both; }
+.animate-fadeInUp-d1  { animation: fadeInUp 0.55s ease-out 0.12s both; }
+.animate-fadeInUp-d2  { animation: fadeInUp 0.55s ease-out 0.24s both; }
+.animate-fadeInUp-d3  { animation: fadeInUp 0.55s ease-out 0.36s both; }
+.animate-slideInLeft  { animation: slideInLeft 0.55s ease-out both; }
+.animate-slideInRight { animation: slideInRight 0.55s ease-out both; }
+.animate-heartbeat    { animation: heartbeat 1.8s ease-in-out infinite; }
+.animate-bounceIn     { animation: bounceIn 0.5s ease-out both; }
+.animate-drift        { animation: drift 9s ease-in-out infinite; }
+.animate-drift-slow   { animation: drift 13s ease-in-out 2s infinite; }
+.animate-counter-flash { animation: counterFlash 0.16s ease-in-out infinite; }
+.animate-pawfie-burst { animation: pawfieBurst 0.68s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.animate-burst-ring   { animation: burstRing 0.85s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.animate-burst-ring-d1 { animation: burstRing 0.95s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both; }
+.animate-burst-particle { animation: burstParticle 0.78s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.animate-check-pop      { animation: checkPop 0.48s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.animate-check-circle   { stroke-dasharray: 166; stroke-dashoffset: 166; animation: checkCircleDraw 0.45s cubic-bezier(0.65, 0, 0.45, 1) 0.08s forwards; }
+.animate-check-tick     { stroke-dasharray: 40; stroke-dashoffset: 40; animation: checkTickDraw 0.36s cubic-bezier(0.65, 0, 0.45, 1) 0.36s forwards; }
+.animate-check-pulse    { animation: checkPulse 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.62s both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float,
+  .animate-float-slow,
+  .animate-float-delay,
+  .animate-fadeInUp,
+  .animate-fadeInUp-d1,
+  .animate-fadeInUp-d2,
+  .animate-fadeInUp-d3,
+  .animate-slideInLeft,
+  .animate-slideInRight,
+  .animate-heartbeat,
+  .animate-bounceIn,
+  .animate-drift,
+  .animate-drift-slow,
+  .animate-check-pop,
+  .animate-check-circle,
+  .animate-check-tick,
+  .animate-check-pulse {
+    animation: none !important;
+  }
+  .animate-check-circle,
+  .animate-check-tick {
+    stroke-dashoffset: 0 !important;
+  }
+}

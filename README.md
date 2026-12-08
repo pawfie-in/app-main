@@ -1,16 +1,84 @@
-# React + Vite
+# Pawfie 🐾
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### For her. In every life we save.
 
-Currently, two official plugins are available:
+Pawfie is building a trusted ecosystem for animal protection, medical awareness, and verified veterinary support across India.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Our mission is to make animal welfare resources more accessible by connecting pet parents, veterinarians, rescuers, volunteers, and welfare organisations.
 
-## React Compiler
+## 🌱 Our Vision
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+We envision a world where every animal has access to timely care, reliable medical information, and a supportive community.
 
-## Expanding the Oxlint configuration
+## ✨ What We're Building
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Animal Protection:** Making animal welfare resources more accessible.
+- **Medical Awareness:** Helping people understand animal health and emergency first-aid information.
+- **Veterinary Support:** Building a network of verified veterinary professionals.
+- **Community Ecosystem:** Connecting pet parents, rescuers, volunteers, NGOs, and supporters.
+
+## 🛠️ Technology Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Supabase
+- PostgreSQL
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pawfie-in/app-main.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd app-main
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file in the project root and configure:
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## 🔐 Environment & Security
+
+Environment variables are not committed to this repository.
+
+Never expose Supabase secret keys, service-role keys, or database credentials in frontend code.
+
+## 📍 Project Status
+
+Pawfie is currently under development. The early-access waitlist is functional, with additional platform features being developed.
+
+## 🌐 Website
+
+Coming soon.
+
+---
+
+**Pawfie — For her. In every life we save.**

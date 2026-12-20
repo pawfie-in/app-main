@@ -6,18 +6,18 @@ Pawfie is building a trusted ecosystem for animal protection, medical awareness,
 
 Our mission is to make animal welfare resources more accessible by connecting pet parents, veterinarians, rescuers, volunteers, and welfare organisations.
 
-## 🌱 Our Vision
+## Our Vision
 
 We envision a world where every animal has access to timely care, reliable medical information, and a supportive community.
 
-## ✨ What We're Building
+## What We're Building
 
 - **Animal Protection:** Making animal welfare resources more accessible.
 - **Medical Awareness:** Helping people understand animal health and emergency first-aid information.
 - **Veterinary Support:** Building a network of verified veterinary professionals.
 - **Community Ecosystem:** Connecting pet parents, rescuers, volunteers, NGOs, and supporters.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - React
 - Vite
@@ -26,7 +26,7 @@ We envision a world where every animal has access to timely care, reliable medic
 - Supabase
 - PostgreSQL
 
-## 🚀 Getting Started
+## Getting Started
 
 Clone the repository:
 
@@ -65,19 +65,14 @@ Build for production:
 npm run build
 ```
 
-## 🔐 Environment & Security
 
-Environment variables are not committed to this repository.
-
-Never expose Supabase secret keys, service-role keys, or database credentials in frontend code.
-
-## 📍 Project Status
+## Project Status
 
 Pawfie is currently under development. The early-access waitlist is functional, with additional platform features being developed.
 
-## 🌐 Website
+## Website
 
-Coming soon.
+https://app-main.pawfie-in.workers.dev/
 
 ---
 
